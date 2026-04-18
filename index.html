@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yeferson Culma — AI & Automation Engineer based in Melbourne. Python, Playwright, LLM pipelines, and Adobe video work." />
+    <meta name="theme-color" content="#0f1720" />
+    <meta property="og:title" content="Yeferson Culma — AI & Automation Engineer" />
+    <meta property="og:description" content="Portfolio of AI/automation projects, certifications, video work, and measurable e-commerce testing wins." />
+    <meta property="og:type" content="website" />
+    <title>Yeferson Culma — AI & Automation Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Yeferson Culma home">
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2" />
+            <path d="M10 10 L16 18 L22 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M16 18 V23" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-name">Yeferson Culma</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#coursework">Coursework</a>
+          <a href="#video">Video</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" data-theme-toggle type="button" aria-label="Switch to dark mode">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container hero-inner">
+          <p class="eyebrow"><span class="dot"></span> Available for roles in Australia</p>
+          <h1 class="hero-title">
+            AI &amp; Automation Engineer<br />
+            building <em>calm, testable</em> systems.
+          </h1>
+          <p class="hero-sub">
+            Python, JavaScript, and local LLM pipelines. I design Playwright test frameworks, ship
+            privacy-first classifiers, and bring Adobe-level polish to the stories I tell about my work.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-ghost" href="mailto:ferney1142@gmail.com">Get in touch →</a>
+          </div>
+          <ul class="hero-meta" role="list">
+            <li><strong>Melbourne</strong><span>Australia</span></li>
+            <li><strong>Python · JS/TS</strong><span>Playwright · Ollama</span></li>
+            <li><strong>Kotlin · Android</strong><span>Docker · GitHub Actions</span></li>
+            <li><strong>Adobe</strong><span>Premiere Pro · Express</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SKILLS STRIP -->
+      <section class="strip" aria-label="Technologies">
+        <div class="container">
+          <div class="ticker" role="list">
+            <span>Playwright</span><span>Pytest</span><span>Python</span><span>Ollama</span>
+            <span>FastAPI</span><span>Docker</span><span>GitHub Actions</span><span>Kotlin</span>
+            <span>Android SDK</span><span>React</span><span>Node.js</span><span>Azure</span>
+            <span>Kali Linux</span><span>Windows Server</span><span>Adobe Premiere Pro</span>
+            <span>Adobe Express</span><span>Prompt Engineering</span><span>SQL</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">IT &amp; Automation</p>
+            <h2>Selected projects</h2>
+            <p class="section-lede">
+              Production-leaning work across test automation, applied LLMs, and mobile. Code is
+              versioned on GitHub &amp; Bitbucket; internship repos are private but documented below.
+            </p>
+          </header>
+
+          <div class="project-grid">
+            <article class="project project--feature">
+              <div class="project-media">
+                <div class="code-card" aria-hidden="true">
+                  <div class="code-card-dots"><i></i><i></i><i></i></div>
+                  <pre><code><span class="c-k">test</span>(<span class="c-s">'invoice totals honour tax-inclusive pricing'</span>, <span class="c-k">async</span> ({ page }) =&gt; {
+  <span class="c-k">const</span> cart = <span class="c-k">new</span> <span class="c-t">CartPage</span>(page);
+  <span class="c-k">await</span> cart.addItem(<span class="c-s">'SKU-142'</span>, { qty: <span class="c-n">3</span> });
+  <span class="c-k">await</span> <span class="c-t">expect</span>(cart.total).toHaveText(<span class="c-s">'$326.70'</span>);
+});</code></pre>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="tag">Playwright · JS · POM</span>
+                <h3>WebCommander UI Automation</h3>
+                <p class="project-meta">Automation Engineer Internship · WebAlive, Melbourne · Nov 2025 – Feb 2026</p>
+                <p>
+                  Designed and implemented a maintainable E2E automation framework for a dynamic SPA
+                  e-commerce platform. Covered Admin, Editor, and Frontend roles across Accounts,
+                  Items, Orders, Invoices, and Payments — including tax-inclusive and tax-exclusive
+                  scenarios that improved regression reliability.
+                </p>
+                <ul class="project-bullets">
+                  <li>Page Object Model with abstraction layers for readability at scale</li>
+                  <li>Defensive patterns for loaders, overlays, dropdowns, and modals</li>
+                  <li>Automated diagnostics: screenshots, traces, HTML reporting</li>
+                  <li>Multi-browser matrix (Chromium, Firefox, Safari, Edge, Chrome)</li>
+                </ul>
+                <div class="project-links">
+                  <span class="link-muted">Private repo · Bitbucket</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-body">
+                <span class="tag">Python · FastAPI · Ollama</span>
+                <h3>LLM Text Classifier — Cloud Deployment</h3>
+                <p class="project-meta">Virtual Internship · Manuela Beltrán University · Sep 2025 – Feb 2026</p>
+                <p>
+                  Privacy-preserving LLM text classifier to help psychology professionals triage risk
+                  indicators. End-to-end pipeline with FastAPI + Ollama (DeepSeek-R1), GDPR-style PII
+                  scrubbing, deployed to a Google Cloud VM behind a Caddy HTTPS reverse proxy.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/Ferney1142/Test-Sacks" target="_blank" rel="noopener">Reference repo ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-body">
+                <span class="tag">Python · Ollama · Local-first</span>
+                <h3>LLM Secure Text Classifier — Local Deployment</h3>
+                <p class="project-meta">Virtual Internship · Manuela Beltrán University · Mar 2025 – Jul 2025</p>
+                <p>
+                  Fully local classification pipeline using Python + Ollama (DeepSeek-R1). GDPR-style
+                  PII scrubbing, simple web dashboard for review, and privacy-by-design architecture.
+                  Reviewed and used by psychology professionals.
+                </p>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-body">
+                <span class="tag">Kotlin · Android · Android TV</span>
+                <h3>Medication Reminder (Android + TV)</h3>
+                <p class="project-meta">Software Engineering Intern · Sep 2024 – Jan 2025</p>
+                <p>
+                  Cross-device reminder app to improve medication adherence for older adults:
+                  scheduled on-screen reminders, audible prompts, caregiver setup flows, persistent
+                  notifications, offline-first storage, and accessibility-focused UI.
+                </p>
+              </div>
+            </article>
+
+            <article class="project project--kpi">
+              <div class="project-body">
+                <span class="tag">E-commerce Quality</span>
+                <h3>E-commerce testing wins</h3>
+                <p>
+                  Measurable quality impact from the WebCommander automation framework across a live
+                  SPA storefront.
+                </p>
+                <dl class="kpi-list">
+                  <div>
+                    <dt>User flows covered</dt>
+                    <dd>Accounts · Items · Orders · Invoices · Payments</dd>
+                  </div>
+                  <div>
+                    <dt>Pricing scenarios</dt>
+                    <dd>Tax-inclusive &amp; exclusive, regression-hardened</dd>
+                  </div>
+                  <div>
+                    <dt>Browsers in matrix</dt>
+                    <dd>5 (Chromium, Firefox, Safari, Edge, Chrome)</dd>
+                  </div>
+                  <div>
+                    <dt>Roles tested</dt>
+                    <dd>Admin · Editor · Frontend (multi-tab)</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section class="section section--alt" id="certifications">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Credentials</p>
+            <h2>Certifications</h2>
+            <p class="section-lede">
+              Programming, cloud, and design fundamentals — collected across my engineering path
+              from Colombia to Australia.
+            </p>
+          </header>
+
+          <ul class="cert-grid" role="list">
+            <li class="cert"><span class="cert-badge">AWS</span><div><h3>AWS Fundamentals</h3><p>Amazon Web Services · Certificate</p></div></li>
+            <li class="cert"><span class="cert-badge">UdeA</span><div><h3>Mobile Application Development Program</h3><p>Universidad de Antioquia · Multi-module program</p></div></li>
+            <li class="cert"><span class="cert-badge">UdeA</span><div><h3>Programming Fundamentals Program</h3><p>Universidad de Antioquia</p></div></li>
+            <li class="cert"><span class="cert-badge">MT</span><div><h3>Mentor — MisiónTIC 2022</h3><p>Colombian national IT training program</p></div></li>
+            <li class="cert"><span class="cert-badge">UMB</span><div><h3>Monitor / Tutor — UMB 2021</h3><p>Universidad Manuela Beltrán</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>Python</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>Java</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>JavaScript</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>HTML</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>CSS</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">SL</span><div><h3>C++</h3><p>SoloLearn</p></div></li>
+            <li class="cert"><span class="cert-badge">Fig</span><div><h3>Figma — Design Delivery</h3><p>Short course certificate</p></div></li>
+            <li class="cert"><span class="cert-badge">AD</span><div><h3>Digital Activism</h3><p>Short course certificate</p></div></li>
+            <li class="cert"><span class="cert-badge">RSA</span><div><h3>RSA — Responsible Service of Alcohol</h3><p>Victoria, Australia</p></div></li>
+            <li class="cert"><span class="cert-badge">Com</span><div><h3>General Compliance Certificate</h3><p>Workplace compliance</p></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- COURSEWORK -->
+      <section class="section" id="coursework">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Study</p>
+            <h2>Coursework &amp; focus areas</h2>
+            <p class="section-lede">
+              Active programs and topics I'm actively practising alongside my internships.
+            </p>
+          </header>
+
+          <div class="course-grid">
+            <article class="course">
+              <h3>Bachelor of Engineering Technology — Software Engineering</h3>
+              <p class="course-meta">Universidad Manuela Beltrán (Remote) · Expected Jul 2026</p>
+              <ul>
+                <li>Software architecture &amp; engineering practice</li>
+                <li>Agile/Scrum — sprint delivery and retros</li>
+                <li>Databases, SQL, REST API design</li>
+                <li>Capstone research on applied AI &amp; automation</li>
+              </ul>
+            </article>
+            <article class="course">
+              <h3>Diploma of Cyber Security</h3>
+              <p class="course-meta">Melbourne, Australia · Mar 2026</p>
+              <ul>
+                <li>Kali Linux, Windows Server 2019 labs</li>
+                <li>Network fundamentals &amp; threat modelling</li>
+                <li>Compliance, privacy, and secure deployment</li>
+                <li>Hands-on exercises with containerised environments</li>
+              </ul>
+            </article>
+            <article class="course">
+              <h3>Self-directed topics</h3>
+              <p class="course-meta">Continuous · 2024 – present</p>
+              <ul>
+                <li>Local LLMs — Ollama, DeepSeek-R1, prompt design</li>
+                <li>React, Node.js, TypeScript for internal tooling</li>
+                <li>CI/CD with GitHub Actions and Docker</li>
+                <li>Kanban vs XP vs Scrum — comparative research</li>
+              </ul>
+            </article>
+            <article class="course">
+              <h3>Teaching &amp; mentoring</h3>
+              <p class="course-meta">Monitor / Tutor · Dec 2023 – Mar 2024</p>
+              <ul>
+                <li>Programming fundamentals for first-year students</li>
+                <li>IT troubleshooting &amp; Linux basics workshops</li>
+                <li>Created concise lab setup and troubleshooting guides</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section class="section section--alt" id="video">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Adobe</p>
+            <h2>Video &amp; visual work</h2>
+            <p class="section-lede">
+              Research and engineering topics translated into short-form video. Edited in
+              <strong>Adobe Premiere Pro</strong> with supporting graphics from <strong>Adobe Express</strong>.
+            </p>
+          </header>
+
+          <div class="video-grid">
+            <article class="video-card">
+              <div class="video-thumb" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="v1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#0c4e54" /><stop offset="1" stop-color="#01696f" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="225" fill="url(#v1)" />
+                  <g fill="rgba(255,255,255,0.9)">
+                    <rect x="40" y="40" width="60" height="145" rx="4" />
+                    <rect x="120" y="80" width="60" height="105" rx="4" />
+                    <rect x="200" y="60" width="60" height="125" rx="4" />
+                    <rect x="280" y="100" width="60" height="85" rx="4" />
+                  </g>
+                  <text x="40" y="30" fill="rgba(255,255,255,0.85)" font-family="JetBrains Mono, monospace" font-size="11">KANBAN // XP // SCRUM</text>
+                </svg>
+              </div>
+              <div class="video-body">
+                <span class="tag">Premiere Pro</span>
+                <h3>Kanban vs XP &amp; Scrum</h3>
+                <p>Comparative analysis of agile methodologies — narration, motion titles, and on-screen diagrams assembled from research notes.</p>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-thumb" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="v2" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#964219" /><stop offset="1" stop-color="#da7101" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="225" fill="url(#v2)" />
+                  <g stroke="rgba(255,255,255,0.8)" stroke-width="2" fill="none">
+                    <path d="M30 170 Q120 80 200 120 T370 60" />
+                    <circle cx="200" cy="120" r="5" fill="#fff" />
+                    <circle cx="370" cy="60" r="5" fill="#fff" />
+                  </g>
+                  <text x="30" y="30" fill="rgba(255,255,255,0.9)" font-family="JetBrains Mono, monospace" font-size="11">MARKET RESEARCH</text>
+                </svg>
+              </div>
+              <div class="video-body">
+                <span class="tag">Premiere Pro</span>
+                <h3>Market Research</h3>
+                <p>Edited market research presentation with data overlays, pacing cuts, and caption tracks for accessibility.</p>
+              </div>
+            </article>
+
+            <article class="video-card">
+              <div class="video-thumb" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="v3" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#1a1a1a" /><stop offset="1" stop-color="#3d3d3d" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="225" fill="url(#v3)" />
+                  <g fill="none" stroke="#4f98a3" stroke-width="2">
+                    <rect x="60" y="50" width="120" height="70" rx="6" />
+                    <rect x="220" y="50" width="120" height="70" rx="6" />
+                    <rect x="140" y="140" width="120" height="50" rx="6" />
+                    <path d="M180 120 L180 140 M220 120 L220 140" />
+                  </g>
+                  <text x="60" y="35" fill="rgba(255,255,255,0.85)" font-family="JetBrains Mono, monospace" font-size="11">EMPRENDIMIENTO</text>
+                </svg>
+              </div>
+              <div class="video-body">
+                <span class="tag">Premiere Pro · Express</span>
+                <h3>Entrepreneurship Pitch</h3>
+                <p>Short pitch video with branded lower-thirds and title cards designed in Adobe Express.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="video-note">
+            Source <code>.prproj</code> files are kept locally in Adobe Premiere Pro 25/26 projects; happy to share exports on request.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <header class="section-head section-head--center">
+            <p class="eyebrow">Contact</p>
+            <h2>Let's build something dependable.</h2>
+            <p class="section-lede">
+              I'm looking for roles in Australia focused on applied AI, intelligent automation, and
+              software engineering. References available on request.
+            </p>
+          </header>
+
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:ferney1142@gmail.com">ferney1142@gmail.com</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/yeferson-culma" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Ferney1142" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-ghost" href="tel:+61420770039">+61 420 770 039</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Yeferson Culma · Melbourne, Australia</p>
+        <p class="muted">Built with HTML, CSS, and intent.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  <script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  var scrollRaf=0;
+  function emitScroll(){
+    scrollRaf=0;
+    var x=window.scrollX||window.pageXOffset||0;
+    var y=window.scrollY||window.pageYOffset||0;
+    window.parent.postMessage({type:'INLINE_EDIT_SCROLL',scrollX:x,scrollY:y},'*');
+  }
+  window.addEventListener('scroll',function(){
+    if(scrollRaf)return;
+    scrollRaf=requestAnimationFrame(emitScroll);
+  },{passive:true,capture:true});
+  emitScroll();
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
